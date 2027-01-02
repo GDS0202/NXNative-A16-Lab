@@ -6,10 +6,51 @@
       "repo": "seedds/nxnative",
       "ref": "main",
       "reviewed_sha": "975bb4c14456d145eb3d969814534eecdd996ce9",
-      "observed_sha": "975bb4c14456d145eb3d969814534eecdd996ce9",
+      "observed_sha": "274a0e2d12445b55092b7d8f28ae605a9857bebe",
       "license": "MIT",
-      "pull_candidates": [],
-      "status": "reviewed-reference"
+      "pull_candidates": [
+        {
+          "number": 4358,
+          "head": "c0e9185498dde3c7e4121cd4f37ff2f28ca6f2e9",
+          "areas": [
+            "pipelines"
+          ],
+          "url": "https://github.com/seedds/nxnative/pull/4358"
+        },
+        {
+          "number": 4450,
+          "head": "899165fa4cb42c4e8cd24f036e4f0f21cd8ef805",
+          "areas": [
+            "pipelines"
+          ],
+          "url": "https://github.com/seedds/nxnative/pull/4450"
+        },
+        {
+          "number": 4479,
+          "head": "c79d9f530918ec61923d98b1450fc22822cb64bd",
+          "areas": [
+            "textures"
+          ],
+          "url": "https://github.com/seedds/nxnative/pull/4479"
+        },
+        {
+          "number": 4811,
+          "head": "40a742deed4cdb7810fac8b4764e3d12672d4e0c",
+          "areas": [
+            "pipelines"
+          ],
+          "url": "https://github.com/seedds/nxnative/pull/4811"
+        },
+        {
+          "number": 4815,
+          "head": "7402ff96571de8a355847cec1011d643e26421a0",
+          "areas": [
+            "pipelines"
+          ],
+          "url": "https://github.com/seedds/nxnative/pull/4815"
+        }
+      ],
+      "status": "observed"
     },
     {
       "repo": "zenvyzenshiro/NXNativeWindows",
@@ -18,7 +59,7 @@
       "observed_sha": "269d61ff974b2e8e073d7357466ae130c3f6812f",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "observed"
     },
     {
       "repo": "Jeb0978/nxnative-a16",
@@ -27,7 +68,7 @@
       "observed_sha": "ae43b9950e19d13d66614c23992796ed288fc431",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "observed"
     },
     {
       "repo": "4ppp44/nxnative-ios17",
@@ -36,7 +77,7 @@
       "observed_sha": "f5bf6a8e1090efa53ef92ecabed11e09b062c7c6",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "observed"
     },
     {
       "repo": "frs0n/macnativegames",
@@ -45,16 +86,16 @@
       "observed_sha": "e58b2bd08ca54f82af1449bbfb812843f5e63de3",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "observed"
     },
     {
       "repo": "widmonstertony/nxnative",
       "ref": "main",
       "reviewed_sha": "93578abad6704ae95fbf60e80027469f145b02cf",
-      "observed_sha": "93578abad6704ae95fbf60e80027469f145b02cf",
+      "observed_sha": "5077416f2dfeb942fc077790c44667ad21d87e78",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "observed"
     },
     {
       "repo": "widmonstertony/nxnative",
@@ -63,7 +104,7 @@
       "observed_sha": "3d2c3805f71d5749da2c4686f530547041ec3f69",
       "license": "MIT",
       "pull_candidates": [],
-      "status": "reviewed-reference"
+      "status": "unavailable-no-integration"
     }
   ]
 }
